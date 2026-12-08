@@ -1,5 +1,5 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>108 &middot; Launch: review and pay &middot; SMB Portal</title>
+<html><head><meta charset="utf-8"><title>108 &middot; Start trial: card and terms &middot; SMB Portal</title>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -182,47 +182,50 @@ body{display:flex;flex-direction:column;align-items:center}
 .toggle.on{background:#1F8A4C}.toggle.on:after{left:16px}
 .stepper{display:inline-flex;align-items:center;border:1px solid #D5D8DE;border-radius:10px;overflow:hidden;background:#fff}
 .stepper span{width:34px;height:34px;display:flex;align-items:center;justify-content:center;font:600 15px Brand,sans-serif;color:#3F4450}
+.nav div.lk{opacity:.5;border-style:dashed}
+.ops{--hdr:#16181D}
 .stepper b{width:44px;text-align:center;font:600 14px Brand,sans-serif;border-left:1px solid #E5E7EB;border-right:1px solid #E5E7EB;line-height:34px}
 </style></head>
 <body>
 <div class="page-head">
   <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/108-Launch-review-and-pay.html">Open in clickable prototype &rarr;</a>
   <div class="eyebrow">108 &middot; Hub · Launch</div>
-  <div class="title">Launch: review and pay</div>
-  <div class="sub">Step 3. Summary, card payment through Stripe (mock), terms, and the Launch button. Monthly billing, one invoice per account, no free trial.</div><div class="pn"><a href="107-Launch-configure.html">&larr; 107 Launch: configure</a> &nbsp;&middot;&nbsp; <a href="109-Provisioning-progress.html">109 Provisioning progress &rarr;</a></div>
+  <div class="title">Start trial: card and terms</div>
+  <div class="sub">Changed after 12/8 (Feature List from Box). Step 3. The first 30 days cost $445 (trial and build on MStrategy's demo Box, non-production). Unless cancelled, Stripe then bills the full $1,445 monthly, or annual prepaid at 20% off. Production months start on the 1st (Doug's proposal; proration still open with Gino), so the first charge is prorated. Its webhooks (subscription created, invoice paid) update our database. The customer acknowledges the trial is on our Box with test documents only. Clicking Start sends the sign-up to us for review (203, 401).</div><div class="pn"><a href="107-Launch-configure.html">&larr; 107 Start trial: name your portal</a> &nbsp;&middot;&nbsp; <a href="109-Provisioning-progress.html">109 Sign-up in review &rarr;</a></div>
 </div>
-<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="108 Launch: review and pay">
-<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="on">My portals</div><div class="">Billing</div><div class="">Team</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; Launch a portal</div>
+<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="108 Start trial: card and terms">
+<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="on">My portals</div><div class="">Usage</div><div class="">Billing</div><div class="">Team</div><div class="">What&#39;s new</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; hub.mstrategygroup.com &middot; Start your trial</div>
 <div style="padding:28px 40px 40px;min-height:740px">
-  <div class="steps"><div class="stp done"><i>&#10003;</i>Choose a plan</div><div class="stl"></div><div class="stp done"><i>&#10003;</i>Configure</div><div class="stl"></div><div class="stp on"><i>3</i>Review and pay</div></div>
-  <div class="h1 mt24">Review and pay</div>
+  <div class="steps"><div class="stp done"><i>&#10003;</i>Your portal</div><div class="stl"></div><div class="stp done"><i>&#10003;</i>Name and Box</div><div class="stl"></div><div class="stp on"><i>3</i>Card and start</div></div>
+  <div class="h1 mt24">Pay for your trial and build</div>
+  <div class="t12 muted mt8">$445 today covers 30 days on our demo Box. Production billing starts Mar 11 unless you cancel.</div>
   <div class="row mt24" style="gap:24px">
     <div style="flex:1" class="col">
-      <div class="card"><div class="ch">Your portal<span class="t12" style="color:var(--deep)">Edit</span></div><div class="cb">
-        <table class="tbl"><tr><td class="muted" style="width:200px">Name</td><td>Cedar Ridge Portal</td></tr>
-        <tr><td class="muted">Address</td><td>mstrategy-cedarridge.azurewebsites.net</td></tr>
-        <tr><td class="muted">Plan</td><td>Premium &middot; 500 monthly active users</td></tr>
-        <tr><td class="muted">Branding from</td><td>cedarridgeadvisory.com</td></tr>
-        <tr><td class="muted" style="border:0">Box</td><td style="border:0">Enterprise ID 48211907 &middot; Box admin: Marcus Lee</td></tr></table></div></div>
-      <div class="card"><div class="ch">Payment<span class="t11 muted">Secured by Stripe</span></div><div class="cb col">
+      <div class="card"><div class="ch">Your trial<span class="t12" style="color:var(--deep)">Edit</span></div><div class="cb">
+        <table class="tbl"><tr><td class="muted" style="width:200px">Portal</td><td>Cedar Ridge Portal &middot; inportal.com/cedarridge</td></tr>
+        <tr><td class="muted">Use case</td><td>Client onboarding</td></tr>
+        <tr><td class="muted">Plan</td><td>Connect Base, billed monthly</td></tr>
+        <tr><td class="muted" style="border:0">Trial</td><td style="border:0">Feb 9 to Mar 10 &middot; on MStrategy's demo Box</td></tr></table></div></div>
+      <div class="card"><div class="ch">Card<span class="t11 muted">Secured by Stripe</span></div><div class="cb col">
         <div style=""><label class="lbl">Name on card</label><div class="field">Dana Mercer</div></div>
         <div><label class="lbl">Card</label><div class="field"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>&nbsp; 4242 4242 4242 4242<span class="sp"></span><span class="muted">12 / 28 &nbsp;&nbsp; &bull;&bull;&bull;</span></div></div>
         <div class="grid2"><div style=""><label class="lbl">Country</label><div class="field">United States</div></div><div style=""><label class="lbl">ZIP code</label><div class="field">80202</div></div></div>
-        <div class="row" style="gap:10px;align-items:center"><div class="cbx on"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M20 6L9 17l-5-5"/></svg></div><span class="t12">Save this card for future portals and invoices</span></div>
       </div></div>
-      <div class="row" style="gap:10px;align-items:flex-start"><div class="cbx on"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M20 6L9 17l-5-5"/></svg></div><div class="t12">I agree to the <span style="color:var(--deep);font-weight:600">MStrategy Terms of Service</span> and <span style="color:var(--deep);font-weight:600">Order Terms</span>, and authorize monthly charges until I cancel.</div></div>
+      <div class="card" style="padding:16px 18px" ><div class="col" style="gap:12px">
+        <div class="row" style="gap:10px;align-items:flex-start"><div class="cbx on"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M20 6L9 17l-5-5"/></svg></div><div class="t12">I understand the trial runs on MStrategy's Box and I'll upload test documents only.</div></div>
+        <div class="row" style="gap:10px;align-items:flex-start"><div class="cbx on"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M20 6L9 17l-5-5"/></svg></div><div class="t12">I agree to the <span style="color:var(--deep);font-weight:600">Connect Terms and Conditions</span>, and authorize $445 today, $978.87 on Mar 11 and $1,445 on the 1st of each month after that until I cancel.</div></div></div></div>
     </div>
     <div style="width:340px;flex:none" class="col">
       
-<div class="card" style="width:340px;flex:none"><div class="ch">Order summary</div><div class="cb col" style="gap:12px">
-  <div class="row"><span class="t12 sp">Premium plan</span><span class="b13">$X,XXX / mo</span></div>
-  <div class="row"><span class="t12 sp">Users included</span><span class="t12">500</span></div>
-  <div class="row"><span class="t12 sp">Extra 250-user packs &times; 0</span><span class="t12">$0</span></div>
+<div class="card" style="width:340px;flex:none"><div class="ch">Summary</div><div class="cb col" style="gap:12px">
+  <div class="row"><span class="t12 sp">Connect Base, billed monthly</span><span class="b13">$1,445 / mo</span></div>
+  <div class="row"><span class="t12 sp">Today: 30-day trial and build</span><span class="b13">$445</span></div>
+  <div class="row"><span class="t12 sp">Mar 11: rest of March (prorated)</span><span class="t12">$978.87</span></div>
+  <div class="row"><span class="t12 sp">From Apr 1, on the 1st</span><span class="t12">$1,445 / mo</span></div>
   <div class="row"><span class="t12 sp">Tax</span><span class="t12">Calculated by Stripe</span></div>
-  <div style="border-top:1px solid #EFF0F2;padding-top:12px" class="row"><span class="b14 sp">Total</span><span class="b14">$X,XXX / mo</span></div>
-  <div class="t11 muted">Billed monthly. Change your plan or cancel any time.</div></div></div>
-      <div class="btn o lg" style="width:100%"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg> Launch portal &middot; $X,XXX / mo</div>
-      <div class="t11 muted" style="text-align:center">Your card is charged today. Next charge Dec 9, 2026.</div>
+  <div class="t11 muted" style="border-top:1px solid #EFF0F2;padding-top:12px">Cancel before your trial ends and you won't be charged again.</div></div></div>
+      <div class="btn o lg" style="width:100%"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg> Pay $445 and start</div>
+      <div class="t11 muted" style="text-align:center">We review every sign-up, then email you when your demo portal is ready.</div>
     </div>
   </div>
 </div><div class="foot"><span class="c">&copy; 2026 M Strategy Group &middot; Portal Hub</span><div class="l"><span>Privacy</span><span>Terms</span><span>Security</span><span>Support</span></div><span class="c">Payments processed by Stripe</span></div>

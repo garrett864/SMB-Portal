@@ -182,6 +182,8 @@ body{display:flex;flex-direction:column;align-items:center}
 .toggle.on{background:#1F8A4C}.toggle.on:after{left:16px}
 .stepper{display:inline-flex;align-items:center;border:1px solid #D5D8DE;border-radius:10px;overflow:hidden;background:#fff}
 .stepper span{width:34px;height:34px;display:flex;align-items:center;justify-content:center;font:600 15px Brand,sans-serif;color:#3F4450}
+.nav div.lk{opacity:.5;border-style:dashed}
+.ops{--hdr:#16181D}
 .stepper b{width:44px;text-align:center;font:600 14px Brand,sans-serif;border-left:1px solid #E5E7EB;border-right:1px solid #E5E7EB;line-height:34px}
 </style></head>
 <body>
@@ -189,22 +191,22 @@ body{display:flex;flex-direction:column;align-items:center}
   <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/204-Email-receipt.html">Open in clickable prototype &rarr;</a>
   <div class="eyebrow">204 &middot; Email</div>
   <div class="title">Email: receipt</div>
-  <div class="sub">Sent after every charge (launch, plan change, user pack, monthly renewal). Mirrors the line items on the billing page (113).</div><div class="pn"><a href="203-Email-lead-alert.html">&larr; 203 Email: launch lead alert</a> &nbsp;&middot;&nbsp; <a href="301-Portal-branded-login.html">301 Branded login (first draft) &rarr;</a></div>
+  <div class="sub">Sent after each Stripe charge. This one is the trial-and-build fee paid at sign-up.</div><div class="pn"><a href="203-Email-lead-alert.html">&larr; 203 Email: new sign-up to verify</a> &nbsp;&middot;&nbsp; <a href="301-Portal-branded-login.html">301 Branded login (set up by MStrategy) &rarr;</a></div>
 </div>
 <div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="204 Email: receipt">
 <div style="background:#ECEDF0;padding:36px 0 48px;min-height:820px">
 <div class="email">
-  <div class="mailmeta"><b>From</b><span>MStrategy Portal Hub &lt;billing@mstrategygroup.com&gt;</span><b>To</b><span>dana@cedarridgeadvisory.com; billing@cedarridgeadvisory.com</span><b>Subject</b><span style="font-weight:600;color:#16181D">Your MStrategy receipt for $X,XXX</span><b>Date</b><span>Mon, Nov 9, 2026, 4:13 PM</span></div>
+  <div class="mailmeta"><b>From</b><span>MStrategy Portal Hub &lt;billing@mstrategygroup.com&gt;</span><b>To</b><span>dana@cedarridgeadvisory.com; billing@cedarridgeadvisory.com</span><b>Subject</b><span style="font-weight:600;color:#16181D">Your receipt for $445</span><b>Date</b><span>Tue, Feb 9, 2027, 4:13 PM</span></div>
   <div style="padding:26px 36px 0"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"></div><div style="padding:22px 36px 30px">
-  <div class="h2">Receipt for $X,XXX</div>
-  <div class="t12 muted mt8">Paid Nov 9, 2026 &middot; Visa ending 4242 &middot; Receipt #CRA-0001</div>
+  <div class="h2">Receipt for $445</div>
+  <div class="t12 muted mt8">Paid Feb 9, 2027 &middot; Visa ending 4242 &middot; Receipt #CRA-0001</div>
   <table class="tbl mt16" style="border:1px solid #EFF0F2">
     <tr><th>Item</th><th style="text-align:right">Amount</th></tr>
-    <tr><td>Cedar Ridge Portal, Premium plan<br><span class="t11 muted">Nov 9 to Dec 9, 2026 &middot; 500 monthly active users</span></td><td style="text-align:right">$X,XXX</td></tr>
-    <tr><td>Tax</td><td style="text-align:right">$XX</td></tr>
-    <tr><td class="b13" style="border:0">Total</td><td class="b13" style="text-align:right;border:0">$X,XXX</td></tr></table>
+    <tr><td>Cedar Ridge Portal, Connect Base<br><span class="t11 muted">30-day trial and build, Feb 9 to Mar 10, 2027 &middot; on MStrategy's demo Box</span></td><td style="text-align:right">$445</td></tr>
+    <tr><td>Tax</td><td style="text-align:right">$0.00</td></tr>
+    <tr><td class="b13" style="border:0">Total</td><td class="b13" style="text-align:right;border:0">$445</td></tr></table>
   <div class="row mt24" style="gap:10px"><div class="btn s">Download PDF</div><div class="btn s">View billing</div></div>
-  <div class="t12 muted mt16">Your next charge is on Dec 9, 2026. One invoice covers every portal on your account.</div>
+  <div class="t12 muted mt16">Unless you cancel, your next charge is $978.87 on Mar 11 for the rest of March, then $1,445 on the 1st of each month. Prepay a year to save 20%.</div>
 </div><div style="padding:18px 36px;background:#FAFAFB;border-top:1px solid #EFF0F2;font:400 11px Brand,sans-serif;color:#6B7280;line-height:1.6">M Strategy Group &middot; Portal Hub &middot; info@mstrategygroup.com<br>You're receiving this because you have an MStrategy Portal Hub account.</div>
 </div></div>
 </div></div>

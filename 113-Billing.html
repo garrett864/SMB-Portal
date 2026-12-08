@@ -1,5 +1,5 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>113 &middot; Billing &middot; SMB Portal</title>
+<html><head><meta charset="utf-8"><title>113 &middot; Billing (trial) &middot; SMB Portal</title>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -182,40 +182,38 @@ body{display:flex;flex-direction:column;align-items:center}
 .toggle.on{background:#1F8A4C}.toggle.on:after{left:16px}
 .stepper{display:inline-flex;align-items:center;border:1px solid #D5D8DE;border-radius:10px;overflow:hidden;background:#fff}
 .stepper span{width:34px;height:34px;display:flex;align-items:center;justify-content:center;font:600 15px Brand,sans-serif;color:#3F4450}
+.nav div.lk{opacity:.5;border-style:dashed}
+.ops{--hdr:#16181D}
 .stepper b{width:44px;text-align:center;font:600 14px Brand,sans-serif;border-left:1px solid #E5E7EB;border-right:1px solid #E5E7EB;line-height:34px}
 </style></head>
 <body>
 <div class="page-head">
   <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/113-Billing.html">Open in clickable prototype &rarr;</a>
   <div class="eyebrow">113 &middot; Hub</div>
-  <div class="title">Billing</div>
-  <div class="sub">One invoice per account, broken down by portal, with prorated changes listed. Card on file (Stripe), billing contact and invoice history with PDFs. Visible to the Account Owner and Billing Admins.</div><div class="pn"><a href="112-Change-plan-and-users.html">&larr; 112 Change plan / add users</a> &nbsp;&middot;&nbsp; <a href="114-Hub-team-and-roles.html">114 Team and roles &rarr;</a></div>
+  <div class="title">Billing (trial)</div>
+  <div class="sub">Changed after 12/8. During the trial: the $445 trial fee, then a prorated charge to the end of the month, then $1,445 on the 1st. Stripe runs the schedule (11/17 had MStrategy charging cards by hand; Stripe subscriptions replace that). Overage after going live is kept as a placeholder pending commercials.</div><div class="pn"><a href="112-Change-plan-and-users.html">&larr; 112 Billing options (monthly or annual)</a> &nbsp;&middot;&nbsp; <a href="114-Hub-team-and-roles.html">114 Team and roles &rarr;</a></div>
 </div>
-<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="113 Billing">
-<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="">My portals</div><div class="on">Billing</div><div class="">Team</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; Billing</div>
+<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="113 Billing (trial)">
+<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="">My portals</div><div class="">Usage</div><div class="on">Billing</div><div class="">Team</div><div class="">What&#39;s new</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; hub.mstrategygroup.com &middot; Billing</div>
 <div style="padding:32px 40px 40px;min-height:740px">
   <div class="h1">Billing</div>
   <div class="row mt24" style="gap:20px;align-items:flex-start">
     <div class="col" style="flex:1.5">
-      <div class="card"><div class="ch">Next invoice &middot; Dec 9, 2026<span class="b14">$X,XXX</span></div><div class="cb" style="padding:0"><table class="tbl">
-        <tr><th>Portal</th><th>Plan</th><th>Users</th><th style="text-align:right">Monthly</th></tr>
-        <tr><td>Cedar Ridge Portal</td><td>Premium</td><td>500 + 250 pack</td><td style="text-align:right">$X,XXX</td></tr>
-        <tr><td>Fund II Investor Portal</td><td>Enterprise</td><td>1,000</td><td style="text-align:right">$X,XXX</td></tr>
-        <tr><td colspan="3" class="muted">Prorated upgrade, Fund II Investor Portal (Nov 24 to Dec 9)</td><td style="text-align:right">$XXX</td></tr>
-        <tr><td colspan="3" class="b13" style="border:0">Total</td><td class="b13" style="text-align:right;border:0">$X,XXX</td></tr></table></div></div>
-      <div class="card"><div class="ch">Invoice history<span class="t12" style="color:var(--deep)">Download all</span></div><div class="cb" style="padding:0"><table class="tbl">
-        <tr><th>Date</th><th>Description</th><th>Amount</th><th>Status</th><th></th></tr>
-        <tr><td>Nov 24, 2026</td><td>Plan change, Fund II Investor Portal</td><td>$XXX</td><td><span class="pill ok">Paid</span></td><td class="t12" style="color:var(--deep)">PDF</td></tr>
-        <tr><td>Nov 20, 2026</td><td>Launch, Fund II Investor Portal (Base)</td><td>$X,XXX</td><td><span class="pill ok">Paid</span></td><td class="t12" style="color:var(--deep)">PDF</td></tr>
-        <tr><td>Nov 17, 2026</td><td>250-user pack, Cedar Ridge Portal</td><td>$XXX</td><td><span class="pill ok">Paid</span></td><td class="t12" style="color:var(--deep)">PDF</td></tr>
-        <tr><td style="border:0">Nov 9, 2026</td><td style="border:0">Launch, Cedar Ridge Portal (Premium)</td><td style="border:0">$X,XXX</td><td style="border:0"><span class="pill ok">Paid</span></td><td class="t12" style="color:var(--deep);border:0">PDF</td></tr></table></div></div>
+      <div class="card"><div class="ch">Upcoming charges</div><div class="cb" style="padding:0"><table class="tbl">
+        <tr><th>Date</th><th>Description</th><th style="text-align:right">Amount</th></tr>
+        <tr><td>Mar 11, 2027</td><td>Cedar Ridge Portal, Mar 11 to 31 (prorated)</td><td style="text-align:right">$978.87</td></tr>
+        <tr><td style="border:0">Apr 1, 2027</td><td style="border:0">Cedar Ridge Portal, monthly on the 1st</td><td style="text-align:right;border:0">$1,445</td></tr></table>
+        <div class="t11 muted" style="padding:10px 14px 14px">Cancel before Mar 11 and you won't be charged again. After going live, months with more than 50 active users add $289 per extra 10 users.</div></div></div>
+      <div class="card"><div class="ch">History</div><div class="cb" style="padding:0"><table class="tbl">
+        <tr><th>Date</th><th>Description</th><th>Amount</th><th>Status</th></tr>
+        <tr><td style="border:0">Feb 9, 2027</td><td style="border:0">30-day trial and build</td><td style="border:0">$445</td><td style="border:0"><span class="pill ok">Paid</span></td></tr></table></div></div>
     </div>
     <div class="col" style="flex:1">
-      <div class="card"><div class="ch">Payment method<div class="btn s sm">Update</div></div><div class="cb row" style="align-items:center;gap:12px">
+      <div class="card"><div class="ch">Card on file<div class="btn s sm">Update</div></div><div class="cb row" style="align-items:center;gap:12px">
         <div style="width:46px;height:32px;border-radius:6px;background:#1A1F71;color:#fff;font:700 11px Brand,sans-serif;display:flex;align-items:center;justify-content:center">VISA</div>
         <div><div class="b13">Visa ending 4242</div><div class="t11 muted">Expires 12/28 &middot; Dana Mercer</div></div></div></div>
-      <div class="card"><div class="ch">Billing contact<span class="t12" style="color:var(--deep)">Edit</span></div><div class="cb t12" style="line-height:1.6">Priya Shah &middot; Billing Admin<br>billing@cedarridgeadvisory.com<br>1550 Larimer St, Denver CO 80202</div></div>
-      <div class="card"><div class="ch">Billing period</div><div class="cb t12" style="line-height:1.6">Monthly, on the 9th. One invoice covers every portal on this account.</div></div>
+      <div class="card"><div class="ch">Billing<span class="t12" style="color:var(--deep)">Options</span></div><div class="cb t12" style="line-height:1.6">Monthly &middot; switch to annual and save 20%.<br>Billing contact: billing@cedarridgeadvisory.com</div></div>
+      <div class="card"><div class="ch">Payments</div><div class="cb t12 muted" style="line-height:1.6">Payments are processed by Stripe. We never see your full card number.</div></div>
     </div>
   </div>
 </div><div class="foot"><span class="c">&copy; 2026 M Strategy Group &middot; Portal Hub</span><div class="l"><span>Privacy</span><span>Terms</span><span>Security</span><span>Support</span></div><span class="c">Payments processed by Stripe</span></div>

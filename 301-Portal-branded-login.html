@@ -1,5 +1,5 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>301 &middot; Branded login (first draft) &middot; SMB Portal</title>
+<html><head><meta charset="utf-8"><title>301 &middot; Branded login (set up by MStrategy) &middot; SMB Portal</title>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -182,16 +182,18 @@ body{display:flex;flex-direction:column;align-items:center}
 .toggle.on{background:#1F8A4C}.toggle.on:after{left:16px}
 .stepper{display:inline-flex;align-items:center;border:1px solid #D5D8DE;border-radius:10px;overflow:hidden;background:#fff}
 .stepper span{width:34px;height:34px;display:flex;align-items:center;justify-content:center;font:600 15px Brand,sans-serif;color:#3F4450}
+.nav div.lk{opacity:.5;border-style:dashed}
+.ops{--hdr:#16181D}
 .stepper b{width:44px;text-align:center;font:600 14px Brand,sans-serif;border-left:1px solid #E5E7EB;border-right:1px solid #E5E7EB;line-height:34px}
 </style></head>
 <body>
 <div class="page-head">
   <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/301-Portal-branded-login.html">Open in clickable prototype &rarr;</a>
   <div class="eyebrow">301 &middot; Portal · First run</div>
-  <div class="title">Branded login (first draft)</div>
-  <div class="sub">The login page MStrategy generated from cedarridgeadvisory.com. Dana sees a note that it's a first draft; her clients won't. Two-factor sign-in follows the password.</div><div class="pn"><a href="204-Email-receipt.html">&larr; 204 Email: receipt</a> &nbsp;&middot;&nbsp; <a href="302-Setup-branding.html">302 Setup tour: confirm branding &rarr;</a></div>
+  <div class="title">Branded login (set up by MStrategy)</div>
+  <div class="sub">The first login is already branded. After the sign-up is verified (401), the team sets up the demo on MStrategy's Box and applies the logo and colors from cedarridgeadvisory.com. During the trial Dana sees a note that this is a demo on our Box (test documents only). Two-factor sign-in follows the password.</div><div class="pn"><a href="204-Email-receipt.html">&larr; 204 Email: receipt</a> &nbsp;&middot;&nbsp; <a href="302-Setup-branding.html">302 Setup tour: confirm branding &rarr;</a></div>
 </div>
-<div class="stage"><div class="frame" style="--hdr:#1F3D36;--acc:#C08A3E;--soft:#EEF3F1;--deep:#1F3D36;--grad:linear-gradient(90deg,#1F3D36 0%,#2F5D52 60%,#C08A3E 100%);position:relative;" data-screen-label="301 Branded login (first draft)">
+<div class="stage"><div class="frame" style="--hdr:#1F3D36;--acc:#C08A3E;--soft:#EEF3F1;--deep:#1F3D36;--grad:linear-gradient(90deg,#1F3D36 0%,#2F5D52 60%,#C08A3E 100%);position:relative;" data-screen-label="301 Branded login (set up by MStrategy)">
 
 <div style="display:grid;grid-template-columns:1.1fr 1fr;min-height:830px">
   <div style="background:linear-gradient(150deg,#1F3D36 0%,#2F5D52 70%,#3E6B5E 100%);padding:56px 64px;display:flex;flex-direction:column;color:#fff;position:relative;overflow:hidden">
@@ -203,7 +205,7 @@ body{display:flex;flex-direction:column;align-items:center}
     <svg width="420" height="220" viewBox="0 0 420 220" style="position:absolute;right:-40px;top:120px;opacity:.12"><path d="M0 220 L120 40 L240 220 Z" fill="#fff"/><path d="M150 220 L270 70 L420 220 Z" fill="#C08A3E"/></svg>
   </div>
   <div style="background:#fff;padding:64px 72px;display:flex;flex-direction:column;justify-content:center">
-    <div class="banner" style="background:#FBF5EA;color:#7A5300;margin-bottom:28px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7A5300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 2a10 10 0 000 20c1 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.7 1.7-1.7h2a5.6 5.6 0 005.6-5.5C22 6 17.5 2 12 2z"/></svg> <span class="t12">First draft built from cedarridgeadvisory.com. You can change it during setup.</span></div>
+    <div class="banner" style="background:#FBF5EA;color:#7A5300;margin-bottom:28px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7A5300" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 2a10 10 0 000 20c1 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.7 1.7-1.7h2a5.6 5.6 0 005.6-5.5C22 6 17.5 2 12 2z"/></svg> <span class="t12">Your 30-day trial portal, set up by MStrategy in your logo and colors. It runs on MStrategy's Box, so use test documents only.</span></div>
     <div class="h1">Sign in</div>
     <div class="t12 muted mt8">Cedar Ridge Portal</div>
     <div class="mt24"><div style=""><label class="lbl">Email</label><div class="field">dana@cedarridgeadvisory.com</div></div></div>

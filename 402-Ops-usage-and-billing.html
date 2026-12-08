@@ -1,5 +1,5 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>102 &middot; Feature detail: DRM &middot; SMB Portal</title>
+<html><head><meta charset="utf-8"><title>402 &middot; Ops: monthly usage report &middot; SMB Portal</title>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -182,53 +182,38 @@ body{display:flex;flex-direction:column;align-items:center}
 .toggle.on{background:#1F8A4C}.toggle.on:after{left:16px}
 .stepper{display:inline-flex;align-items:center;border:1px solid #D5D8DE;border-radius:10px;overflow:hidden;background:#fff}
 .stepper span{width:34px;height:34px;display:flex;align-items:center;justify-content:center;font:600 15px Brand,sans-serif;color:#3F4450}
+.nav div.lk{opacity:.5;border-style:dashed}
+.ops{--hdr:#16181D}
 .stepper b{width:44px;text-align:center;font:600 14px Brand,sans-serif;border-left:1px solid #E5E7EB;border-right:1px solid #E5E7EB;line-height:34px}
 </style></head>
 <body>
 <div class="page-head">
-  <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/102-Feature-detail-DRM.html">Open in clickable prototype &rarr;</a>
-  <div class="eyebrow">102 &middot; Website</div>
-  <div class="title">Feature detail: DRM</div>
-  <div class="sub">Template for the page behind each feature in the comparison table. DRM is the example because it needs the longest explanation. The tier pill tells visitors which plan includes it. Protected files currently open in a desktop viewer app; a browser viewer is in development.</div><div class="pn"><a href="101-Pricing-and-plans.html">&larr; 101 Pricing and plan comparison</a> &nbsp;&middot;&nbsp; <a href="103-Create-account.html">103 Create account &rarr;</a></div>
+  <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/402-Ops-usage-and-billing.html">Open in clickable prototype &rarr;</a>
+  <div class="eyebrow">402 &middot; MStrategy Ops (internal)</div>
+  <div class="title">Ops: monthly usage report</div>
+  <div class="sub">Changed 12/8. Stripe now runs subscriptions (trial fee, proration, annual prepaid, retries), so the manual "Charge card" button from 11/17 is gone. This page keeps the aggregated usage report (MAU, peak sessions, Box API calls, Azure cost) beside each Stripe status, plus a watch on trials using MStrategy's demo Box. Figures are illustrative.</div><div class="pn"><a href="401-Ops-orders-and-setup.html">&larr; 401 Ops: verify sign-up, then set up</a></div>
 </div>
-<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="102 Feature detail: DRM">
-<div class="hdr light" style="height:72px;padding:0 40px"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"></div><div style="display:flex;gap:30px"><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Platform</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Features</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Pricing</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Why MStrategy</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Contact</span></div><div class="hr"><span style="font:600 14px Brand,sans-serif;color:#2A2E37">Sign in</span><div class="btn o">Get started</div></div></div>
-<div style="padding:22px 64px 0" class="t12 muted">Features &nbsp;&rsaquo;&nbsp; <b style="color:#16181D">DRM</b></div>
-<div style="padding:22px 64px 30px;display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center">
-  <div>
-    <span class="lockpill ent"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg> Included in Enterprise</span>
-    <div class="h1" style="font-size:38px;margin-top:16px">Keep control of documents after they're shared.</div>
-    <div class="lead mt16">Digital rights management travels with the file. Decide who can view, print or copy, set an expiry date, and revoke access to a document even after it has been downloaded.</div>
-    <div style="display:flex;gap:10px;margin-top:24px"><div class="btn o lg">Get started with Enterprise</div><div class="btn s lg"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#16181D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><polygon points="6 4 20 12 6 20 6 4"/></svg> Watch a 2-minute demo</div></div>
+<div class="stage"><div class="frame" style="--hdr:#16181D;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="402 Ops: monthly usage report">
+<div class="hdr"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:34px;filter:brightness(0) invert(1);width:auto;display:block"><div class="dv"></div><div class="prod">Ops &middot; internal</div></div><div class="nav"><div class="">Sign-ups</div><div class="on">Usage</div><div class="">Customers</div><div class="">Release notes</div></div><div class="hr"><span class="acct">support@ alias</span><div class="av" style="background:#3F4450">GJ</div></div></div><div class="strip">Ops &middot; Usage</div>
+<div style="padding:28px 40px 40px;min-height:740px">
+  <div class="row" style="align-items:center"><div><div class="h1">Monthly usage report</div><div class="t12 muted mt8">Aggregated automatically from every portal. Billing runs in Stripe; this view shows usage next to each subscription.</div></div><div class="sp"></div><div class="field" style="width:180px">March 2027 &#9662;</div><div class="btn s" style="margin-left:8px">Export CSV</div></div>
+  <div class="grid4 mt24">
+    <div class="kpi"><div class="l">Portals</div><div class="v">4</div><div class="d">2 live &middot; 2 in trial</div></div>
+    <div class="kpi"><div class="l">Monthly active users</div><div class="v">93</div><div class="d">Peak simultaneous sessions: 17</div></div>
+    <div class="kpi"><div class="l">Box API calls</div><div class="v">31,440</div><div class="d">Demo Box: 3,180</div></div>
+    <div class="kpi"><div class="l">Demo Box storage</div><div class="v">0.9 GB</div><div class="d">Across 2 trials &middot; 1 near limit</div></div>
   </div>
-  <div class="card" style="padding:16px;box-shadow:0 18px 40px rgba(0,0,0,.08)">
-    <div class="row" style="align-items:center"><div class="b13">Q3 Investor Letter.pdf</div><div class="sp"></div><span class="pill ok">Protected</span></div>
-    <div class="row mt12" style="gap:14px">
-      <div class="phbox" style="height:230px;flex:1.2">Document preview</div>
-      <div style="flex:1" class="col">
-        <div class="b13">Rights for this file</div>
-        <div class="row" style="align-items:center"><span class="t12 sp">View</span><div class="toggle on"></div></div>
-        <div class="row" style="align-items:center"><span class="t12 sp">Print</span><div class="toggle"></div></div>
-        <div class="row" style="align-items:center"><span class="t12 sp">Copy text</span><div class="toggle"></div></div>
-        <div><label class="lbl">Access expires</label><div class="field">Dec 31, 2026</div></div>
-        <div class="btn s sm" style="color:#B4321F;justify-content:center">Revoke access now</div>
-      </div>
-    </div>
+  <div class="card mt24"><div class="cb" style="padding:0"><table class="tbl">
+    <tr><th>Customer &middot; portal</th><th>Stripe status</th><th>MAU</th><th>Peak sessions</th><th>Box API calls</th><th>Azure cost</th><th>Next charge</th></tr>
+    <tr><td><div class="b13">Cedar Ridge Advisory</div><div class="t11 muted">Cedar Ridge Portal &middot; demo Box</div></td><td><span class="pill warn">Trialing</span></td><td class="t12">4 / 5 test</td><td class="t12">2</td><td class="t12">1,240</td><td class="t12">$24</td><td class="t12">Mar 11 &middot; $978.87</td></tr>
+    <tr><td><div class="b13">Summit Peak CPAs</div><div class="t11 muted">Summit Peak Portal &middot; demo Box</div></td><td><span class="pill warn">Trialing</span></td><td class="t12">5 / 5 test</td><td class="t12">3</td><td class="t12">1,940</td><td class="t12">$26</td><td class="t12">Mar 7 &middot; $1,165.32</td></tr>
+    <tr><td><div class="b13">Northwind Law Group</div><div class="t11 muted">Client Portal &middot; own Box</div></td><td><span class="pill ok">Active</span></td><td class="t12">38 / 50</td><td class="t12">6</td><td class="t12">13,560</td><td class="t12">$151</td><td class="t12">Mar 2 &middot; $1,445</td></tr>
+    <tr><td><div class="b13">Harbor &amp; Pine Dental</div><div class="t11 muted">Patient Forms &middot; own Box</div></td><td><span class="pill err">Past due</span></td><td class="t12">46 / 50</td><td class="t12">6</td><td class="t12">14,700</td><td class="t12">$163</td><td class="t12">Retry Feb 16</td></tr>
+  </table></div></div>
+  <div class="row mt16" style="gap:20px;align-items:flex-start">
+    <div class="banner info" style="flex:1"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1F3864" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 015.8 1c0 2-3 3-3 3M12 17h.01"/></svg> <span class="t12">Stripe handles the trial fee, proration to the 1st, annual prepaid billing and retries. Webhooks for "subscription created" and "invoice paid" update each portal's record here. Before go-live, Skyler Cumbie reviews the Stripe setup for fraud risk.</span></div>
+    <div class="card cb" style="width:380px;flex:none"><div class="b13">Demo Box watch</div><div class="t12 muted mt8" style="line-height:1.6">Summit Peak is at its 5-user and 0.8 of 1 GB limits. Check that they're uploading test documents only.</div></div>
   </div>
-</div>
-<div style="padding:0 64px 30px" class="grid3">
-  <div class="card cb"><div class="b14">Rights that travel</div><div class="t12 muted mt8">Permissions stay attached to the file wherever it goes: inside the portal, on a laptop, or forwarded by email.</div></div>
-  <div class="card cb"><div class="b14">Expire and revoke</div><div class="t12 muted mt8">Set a date when access ends, or switch it off instantly. The file stops opening for everyone you choose.</div></div>
-  <div class="card cb"><div class="b14">See every open</div><div class="t12 muted mt8">Each view, print attempt and download is logged against the person, so you always know who saw what.</div></div>
-</div>
-<div style="padding:0 64px 40px"><div class="card" style="padding:22px 26px">
-  <div class="h3">How it works</div>
-  <div class="grid4 mt16">
-    <div class="row" style="gap:10px"><div class="dot run" style="background:var(--acc)">1</div><div class="t12">Upload or share a file from your portal as usual</div></div><div class="row" style="gap:10px"><div class="dot run" style="background:var(--acc)">2</div><div class="t12">Choose who can view, print or copy, and for how long</div></div><div class="row" style="gap:10px"><div class="dot run" style="background:var(--acc)">3</div><div class="t12">Recipients open it in the DRM viewer app on their desktop</div></div><div class="row" style="gap:10px"><div class="dot run" style="background:var(--acc)">4</div><div class="t12">Change or revoke rights any time from the activity report</div></div>
-  </div>
-  <div class="banner info mt16"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1F3864" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 015.8 1c0 2-3 3-3 3M12 17h.01"/></svg> <span class="t12">Opening a protected file on a desktop requires the DRM viewer app. A viewer that works right in the browser is in development.</span></div>
-  <div class="t12 muted mt16">Often paired with <span style="color:var(--deep);font-weight:600">Forensic watermarking</span> and <span style="color:var(--deep);font-weight:600">RBAC / ABAC</span>, also in Enterprise.</div>
-</div></div>
-<div style="background:#1E1F22;color:#C9CDD5;padding:28px 64px;display:flex;justify-content:space-between;align-items:center;font:400 12px Brand,sans-serif"><span>&copy; 2026 M Strategy Group &middot; info@mstrategygroup.com</span><span style="display:flex;gap:20px"><span>Privacy Policy</span><span>Terms and Conditions</span><span>Security</span><span>Contact Us</span></span><span>Microsoft Azure Cloud &middot; Native Box ICM &amp; AI &middot; SOC2 Type II</span></div>
+</div><div class="foot"><span class="c">MStrategy Ops &middot; internal only</span><div class="l"><span>Runbook</span><span>Azure</span><span>Stripe</span></div><span class="c">Not visible to customers</span></div>
 </div></div>
 </body></html>

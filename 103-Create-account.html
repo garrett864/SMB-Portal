@@ -1,5 +1,5 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>103 &middot; Create account &middot; SMB Portal</title>
+<html><head><meta charset="utf-8"><title>103 &middot; Create account (buy form) &middot; SMB Portal</title>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -182,39 +182,43 @@ body{display:flex;flex-direction:column;align-items:center}
 .toggle.on{background:#1F8A4C}.toggle.on:after{left:16px}
 .stepper{display:inline-flex;align-items:center;border:1px solid #D5D8DE;border-radius:10px;overflow:hidden;background:#fff}
 .stepper span{width:34px;height:34px;display:flex;align-items:center;justify-content:center;font:600 15px Brand,sans-serif;color:#3F4450}
+.nav div.lk{opacity:.5;border-style:dashed}
+.ops{--hdr:#16181D}
 .stepper b{width:44px;text-align:center;font:600 14px Brand,sans-serif;border-left:1px solid #E5E7EB;border-right:1px solid #E5E7EB;line-height:34px}
 </style></head>
 <body>
 <div class="page-head">
   <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/103-Create-account.html">Open in clickable prototype &rarr;</a>
   <div class="eyebrow">103 &middot; Hub · Sign up</div>
-  <div class="title">Create account</div>
-  <div class="sub">Dana from Cedar Ridge Advisory signs up. The work email domain must match the company website (hard block if it doesn't). The company website is also where branding is pulled from later.</div><div class="pn"><a href="102-Feature-detail-DRM.html">&larr; 102 Feature detail: DRM</a> &nbsp;&middot;&nbsp; <a href="104-Verify-email-and-2FA.html">104 Verify email and set up two-factor sign-in &rarr;</a></div>
+  <div class="title">Create account (buy form)</div>
+  <div class="sub">Sign-up form: name, email, phone, company website (email domain must match), whether they have Box, the Box Enterprise ID, whether they are the Box admin, and (new 12/8) whether their Box plan includes API access, which going live depends on. People with no Box can still trial on our demo Box; we pass the lead to Box or resell. Dana is not the Box admin, so she names Marcus.</div><div class="pn"><a href="102-Feature-detail-Forms-builder.html">&larr; 102 Feature detail: Forms builder</a> &nbsp;&middot;&nbsp; <a href="104-Verify-email-and-2FA.html">104 Verify email and set up two-factor sign-in &rarr;</a></div>
 </div>
-<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="103 Create account">
+<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="103 Create account (buy form)">
 <div class="hdr light" style="height:72px;padding:0 40px"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"></div><div style="display:flex;gap:30px"><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Platform</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Features</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Pricing</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Why MStrategy</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Contact</span></div><div class="hr"><span style="font:600 14px Brand,sans-serif;color:#2A2E37">Sign in</span><div class="btn o">Get started</div></div></div>
-<div style="display:grid;grid-template-columns:1fr 1fr;min-height:760px">
-  <div style="padding:48px 72px;background:#fff">
-    <div class="steps"><div class="stp on"><i>1</i>Create account</div><div class="stl"></div><div class="stp "><i>2</i>Verify</div><div class="stl"></div><div class="stp "><i>3</i>Launch a portal</div></div>
+<div style="display:grid;grid-template-columns:1.1fr 1fr;min-height:760px">
+  <div style="padding:40px 72px;background:#fff">
+    <div class="steps"><div class="stp on"><i>1</i>Create account</div><div class="stl"></div><div class="stp "><i>2</i>Verify</div><div class="stl"></div><div class="stp "><i>3</i>Choose a plan and pay</div></div>
     <div class="h1 mt24">Create your account</div>
-    <div class="t12 muted mt8">You'll choose a plan and launch your portal in the next steps.</div>
+    <div class="t12 muted mt8">Tell us about your company and your Box. Your trial starts after this.</div>
     <div class="grid2 mt24"><div style=""><label class="lbl">First name</label><div class="field">Dana</div></div><div style=""><label class="lbl">Last name</label><div class="field">Mercer</div></div></div>
-    <div class="mt16"><div style=""><label class="lbl">Work email</label><div class="field">dana@cedarridgeadvisory.com</div></div></div>
-    <div class="mt16"><div style=""><label class="lbl">Company name</label><div class="field">Cedar Ridge Advisory</div></div></div>
-    <div class="mt16"><label class="lbl">Company website</label><div class="field">https://cedarridgeadvisory.com</div>
-      <div class="banner ok mt8" style="padding:8px 12px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#166534" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M20 6L9 17l-5-5"/></svg> Your email domain matches this website.</div></div>
+    <div class="grid2 mt16"><div style=""><label class="lbl">Work email</label><div class="field">dana@cedarridgeadvisory.com</div></div><div style=""><label class="lbl">Phone</label><div class="field">(303) 555-0148</div></div></div>
+    <div class="grid2 mt16"><div style=""><label class="lbl">Company name</label><div class="field">Cedar Ridge Advisory</div></div><div><label class="lbl">Company website</label><div class="field">https://cedarridgeadvisory.com</div></div></div>
+    <div class="banner ok mt8" style="padding:8px 12px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#166534" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M20 6L9 17l-5-5"/></svg> Your email domain matches your company website.</div>
+    <div class="mt16"><label class="lbl">Do you currently have Box?</label><div class="row" style="gap:10px"><div class="row" style="border:2px solid var(--acc);background:var(--soft);border-radius:10px;padding:9px 14px;gap:8px;align-items:center;flex:1"><div class="radio on" style="border-color:var(--acc)"></div><span class="t12">Yes</span></div><div class="row" style="border:1px solid #E2E4E8;border-radius:10px;padding:9px 14px;gap:8px;align-items:center;flex:1"><div class="radio" style=""></div><span class="t12">No, not yet</span></div></div></div>
+    <div class="grid2 mt16" style="align-items:start"><div style=""><label class="lbl">Box Enterprise ID</label><div class="field">48211907</div><div class="hint">Box Admin Console &rsaquo; Account &amp; Billing.</div></div><div><label class="lbl">Are you the Box admin?</label><div class="row" style="gap:10px"><div class="row" style="border:1px solid #E2E4E8;border-radius:10px;padding:9px 14px;gap:8px;align-items:center;flex:1"><div class="radio" style=""></div><span class="t12">Yes</span></div><div class="row" style="border:2px solid var(--acc);background:var(--soft);border-radius:10px;padding:9px 14px;gap:8px;align-items:center;flex:1"><div class="radio on" style="border-color:var(--acc)"></div><span class="t12">No</span></div></div></div></div>
+    <div class="grid2 mt16"><div style=""><label class="lbl">Box admin's name</label><div class="field">Marcus Lee</div></div><div style=""><label class="lbl">Box admin's email</label><div class="field">marcus.lee@cedarridgeadvisory.com</div></div></div>
+    <div class="mt16"><label class="lbl">Does your Box plan include API access?</label><div class="row" style="gap:10px"><div class="row" style="border:2px solid var(--acc);background:var(--soft);border-radius:10px;padding:9px 14px;gap:8px;align-items:center;flex:1"><div class="radio on" style="border-color:var(--acc)"></div><span class="t12">Yes</span></div><div class="row" style="border:1px solid #E2E4E8;border-radius:10px;padding:9px 14px;gap:8px;align-items:center;flex:1"><div class="radio" style=""></div><span class="t12">No</span></div><div class="row" style="border:1px solid #E2E4E8;border-radius:10px;padding:9px 14px;gap:8px;align-items:center;flex:1"><div class="radio" style=""></div><span class="t12">Not sure</span></div></div><div class="t11 muted mt8">Needed to go live on your own Box. Your trial runs on ours either way.</div></div>
     <div class="mt16"><div style=""><label class="lbl">Password</label><div class="field">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div><div class="hint">At least 12 characters. You'll also set up two-factor sign-in.</div></div></div>
-    <div class="row mt16" style="gap:10px;align-items:flex-start"><div class="cbx on"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M20 6L9 17l-5-5"/></svg></div><div class="t12">I agree to the MStrategy <span style="color:var(--deep);font-weight:600">Terms of Service</span> and <span style="color:var(--deep);font-weight:600">Privacy Policy</span>.</div></div>
     <div class="btn o lg mt24" style="width:100%">Create account</div>
     <div class="t12 muted mt16" style="text-align:center">Already have an account? <span style="color:var(--deep);font-weight:600">Sign in</span></div>
   </div>
   <div style="padding:56px 64px;background:linear-gradient(180deg,#FFF3EA,#F3F3F3)">
     <div class="eyebrow2">What happens next</div>
-    <div class="h2 mt12">From sign-up to a live portal in one sitting</div>
+    <div class="h2 mt12">From sign-up to your own branded portal</div>
     <div class="col mt24">
-      <div class="row" style="gap:14px"><div class="dot run">1</div><div><div class="b13">Verify your email and set up two-factor sign-in</div><div class="t12 muted mt8" style="margin-top:3px">Every user signs in with a second factor.</div></div></div><div class="row" style="gap:14px"><div class="dot run">2</div><div><div class="b13">Choose Base, Premium or Enterprise</div><div class="t12 muted mt8" style="margin-top:3px">One click. You can change plans any time.</div></div></div><div class="row" style="gap:14px"><div class="dot run">3</div><div><div class="b13">Name your portal and connect your Box</div><div class="t12 muted mt8" style="margin-top:3px">We pull your logo and colors from your website.</div></div></div><div class="row" style="gap:14px"><div class="dot run">4</div><div><div class="b13">Pay by card and launch</div><div class="t12 muted mt8" style="margin-top:3px">Your branded portal is ready in minutes.</div></div></div>
+      <div class="row" style="gap:14px"><div class="dot run">1</div><div><div class="b13">Verify your email and set up two-factor sign-in</div><div class="t12 muted mt8" style="margin-top:3px">Every user signs in with a second factor.</div></div></div><div class="row" style="gap:14px"><div class="dot run">2</div><div><div class="b13">Tell us what the portal is for</div><div class="t12 muted mt8" style="margin-top:3px">One plan, monthly or annual.</div></div></div><div class="row" style="gap:14px"><div class="dot run">3</div><div><div class="b13">Pay $445 for 30 days of trial and build</div><div class="t12 muted mt8" style="margin-top:3px">Then monthly, or prepay a year and save 20%.</div></div></div><div class="row" style="gap:14px"><div class="dot run">4</div><div><div class="b13">We review your sign-up and set up a demo</div><div class="t12 muted mt8" style="margin-top:3px">In your logo and colors, on MStrategy's demo Box, then we email you.</div></div></div>
     </div>
-    <div class="card cb mt24"><div class="t12 muted">Need help with your Box account? Box Consulting will reach out after you launch to connect your Box.</div></div>
+    <div class="card cb mt24"><div class="t12 muted">No Box yet? Start the trial on our demo Box anyway. To go live you'll need Box with API access, and we'll introduce you to the right Box team.</div></div>
   </div>
 </div>
 <div style="background:#1E1F22;color:#C9CDD5;padding:28px 64px;display:flex;justify-content:space-between;align-items:center;font:400 12px Brand,sans-serif"><span>&copy; 2026 M Strategy Group &middot; info@mstrategygroup.com</span><span style="display:flex;gap:20px"><span>Privacy Policy</span><span>Terms and Conditions</span><span>Security</span><span>Contact Us</span></span><span>Microsoft Azure Cloud &middot; Native Box ICM &amp; AI &middot; SOC2 Type II</span></div>

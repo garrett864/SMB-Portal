@@ -1,5 +1,5 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>110 &middot; Hub dashboard: my portals &middot; SMB Portal</title>
+<html><head><meta charset="utf-8"><title>110 &middot; Hub dashboard: my portals (trial) &middot; SMB Portal</title>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -182,47 +182,45 @@ body{display:flex;flex-direction:column;align-items:center}
 .toggle.on{background:#1F8A4C}.toggle.on:after{left:16px}
 .stepper{display:inline-flex;align-items:center;border:1px solid #D5D8DE;border-radius:10px;overflow:hidden;background:#fff}
 .stepper span{width:34px;height:34px;display:flex;align-items:center;justify-content:center;font:600 15px Brand,sans-serif;color:#3F4450}
+.nav div.lk{opacity:.5;border-style:dashed}
+.ops{--hdr:#16181D}
 .stepper b{width:44px;text-align:center;font:600 14px Brand,sans-serif;border-left:1px solid #E5E7EB;border-right:1px solid #E5E7EB;line-height:34px}
 </style></head>
 <body>
 <div class="page-head">
   <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/110-Hub-my-portals.html">Open in clickable prototype &rarr;</a>
   <div class="eyebrow">110 &middot; Hub</div>
-  <div class="title">Hub dashboard: my portals</div>
-  <div class="sub">A few weeks later. Cedar Ridge runs two portals on one account: the main portal on Premium (with one extra user pack) and a new Fund II portal on Base that is still waiting on Box Consulting.</div><div class="pn"><a href="109-Provisioning-progress.html">&larr; 109 Provisioning progress</a> &nbsp;&middot;&nbsp; <a href="111-Portal-detail.html">111 Portal detail &rarr;</a></div>
+  <div class="title">Hub dashboard: my portals (trial)</div>
+  <div class="sub">Changed 12/8. Five days into the 30-day trial. The hub shows days left, test users against the trial limit, the first production charge, and what going live takes: the customer's own Box with API access, set up by MStrategy and Box. A second portal on the same Box is allowed for a different use case at full price; a different person trying to add a portal to the same Box EID is flagged for support (401).</div><div class="pn"><a href="109-Provisioning-progress.html">&larr; 109 Sign-up in review</a> &nbsp;&middot;&nbsp; <a href="111-Portal-detail.html">111 Portal detail (trial) &rarr;</a></div>
 </div>
-<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="110 Hub dashboard: my portals">
-<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="on">My portals</div><div class="">Billing</div><div class="">Team</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; My portals</div>
+<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="110 Hub dashboard: my portals (trial)">
+<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="on">My portals</div><div class="">Usage</div><div class="">Billing</div><div class="">Team</div><div class="">What&#39;s new</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; hub.mstrategygroup.com &middot; My portals</div>
 <div style="padding:32px 40px 40px;min-height:740px">
-  <div class="row" style="align-items:center"><div class="h1">My portals</div><div class="sp"></div><div class="btn o"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M12 5v14M5 12h14"/></svg> Launch a portal</div></div>
+  <div class="row" style="align-items:center"><div class="h1">My portals</div><div class="sp"></div><div class="btn s"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#16181D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M12 5v14M5 12h14"/></svg> Launch a portal</div></div>
   <div class="grid4 mt24">
-    <div class="kpi"><div class="l">Portals</div><div class="v">2</div><div class="d">1 live, 1 awaiting Box</div></div>
-    <div class="kpi"><div class="l">Users this month</div><div class="v">550</div><div class="d">Across all portals</div></div>
-    <div class="kpi"><div class="l">Next invoice</div><div class="v">$X,XXX</div><div class="d">Dec 9, 2026 &middot; Visa 4242</div></div>
-    <div class="kpi"><div class="l">Team</div><div class="v">3</div><div class="d">Hub members</div></div>
+    <div class="kpi"><div class="l">Trial</div><div class="v">25 days left</div><div class="d">Ends Mar 10</div></div>
+    <div class="kpi"><div class="l">Test users</div><div class="v">4 of 5</div><div class="d">2 admins</div></div>
+    <div class="kpi"><div class="l">Next charge</div><div class="v">$978.87</div><div class="d">Mar 11 &middot; prorated to Apr 1</div></div>
+    <div class="kpi"><div class="l">Go live</div><div class="v">Not yet</div><div class="d">Needs your Box with API access</div></div>
   </div>
   <div class="grid3 mt24">
     <div class="card" style="padding:0;overflow:hidden">
   <div style="height:76px;background:linear-gradient(120deg,#1F3D36,#2F5D52);display:flex;align-items:center;padding:0 20px"><img src="assets/cedarridge-logo-white.svg" alt="Cedar Ridge Advisory" style="height:34px;width:auto;display:block"></div>
   <div class="cb col" style="gap:12px">
-    <div class="row" style="align-items:center"><div class="b14 sp">Cedar Ridge Portal</div><span class="pill ok">Live</span></div>
-    <div class="t12 muted">mstrategy-cedarridge.azurewebsites.net</div>
-    <div class="row" style="align-items:center;gap:8px"><span class="t12 sp">Premium plan</span><span class="t12 muted">512 / 750 users this month</span></div>
-    <div class="bar"><b style="width:68%"></b></div><div class="t11 muted">Includes 1 extra 250-user pack</div>
+    <div class="row" style="align-items:center"><div class="b14 sp">Cedar Ridge Portal</div><span class="pill warn">Trial</span></div>
+    <div class="t12 muted">inportal.com/cedarridge</div>
+    <div class="row" style="align-items:center;gap:8px"><span class="t12 sp">Client onboarding</span><span class="t12 muted">4 of 5 test users</span></div>
+    <div class="bar"><b style="width:80%"></b></div><div class="banner warn" style="padding:7px 10px"><span class="t11">Demo on MStrategy's Box. Test documents only.</span></div>
     <div class="row" style="gap:8px"><div class="btn p sm"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg> Open portal</div><div class="btn s sm">Manage</div></div>
   </div></div>
-    <div class="card" style="padding:0;overflow:hidden">
-  <div style="height:76px;background:linear-gradient(120deg,#1F3D36,#2F5D52);display:flex;align-items:center;padding:0 20px"><img src="assets/cedarridge-logo-white.svg" alt="Cedar Ridge Advisory" style="height:34px;width:auto;display:block"></div>
-  <div class="cb col" style="gap:12px">
-    <div class="row" style="align-items:center"><div class="b14 sp">Fund II Investor Portal</div><span class="pill warn">Awaiting Box setup</span></div>
-    <div class="t12 muted">mstrategy-cedarridge-fund2.azurewebsites.net</div>
-    <div class="row" style="align-items:center;gap:8px"><span class="t12 sp">Base plan</span><span class="t12 muted">38 / 500 users this month</span></div>
-    <div class="bar"><b style="width:7%"></b></div><div class="t11 muted">Box Consulting contacted Marcus Lee on Nov 20</div>
-    <div class="row" style="gap:8px"><div class="btn p sm"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg> Open portal</div><div class="btn s sm">Manage</div></div>
-  </div></div>
+    <div class="card cb col" style="gap:12px">
+      <div class="b14">Ready to go live?</div>
+      <div class="t12 muted">Going live moves your portal onto your own Box. You'll need a Box plan with API access.</div>
+      <div class="row" style="gap:10px"><div class="dot wait">1</div><span class="t12">Talk to MStrategy about anything extra you need</span></div><div class="row" style="gap:10px"><div class="dot wait">2</div><span class="t12">Confirm your Box plan includes API access</span></div><div class="row" style="gap:10px"><div class="dot wait">3</div><span class="t12">We connect the portal to your Box with Box Consulting</span></div>
+      <div class="btn o sm" style="width:max-content">Schedule a call</div></div>
     <div class="card" style="border:2px dashed #E2C4AE;background:#FFFBF8;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px">
       <div style="width:48px;height:48px;border-radius:14px;background:var(--soft);display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EC6412" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M12 5v14M5 12h14"/></svg></div>
-      <div class="b14 mt12">Launch another portal</div><div class="t12 muted mt8">Each portal has its own plan, address and branding.</div></div>
+      <div class="b14 mt12">Another use case?</div><div class="t12 muted mt8">You can run more than one portal on the same Box for different use cases. Each is billed separately.</div></div>
   </div>
 </div><div class="foot"><span class="c">&copy; 2026 M Strategy Group &middot; Portal Hub</span><div class="l"><span>Privacy</span><span>Terms</span><span>Security</span><span>Support</span></div><span class="c">Payments processed by Stripe</span></div>
 </div></div>

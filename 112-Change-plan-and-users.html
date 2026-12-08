@@ -1,5 +1,5 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>112 &middot; Change plan / add users &middot; SMB Portal</title>
+<html><head><meta charset="utf-8"><title>112 &middot; Billing options (monthly or annual) &middot; SMB Portal</title>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -182,36 +182,38 @@ body{display:flex;flex-direction:column;align-items:center}
 .toggle.on{background:#1F8A4C}.toggle.on:after{left:16px}
 .stepper{display:inline-flex;align-items:center;border:1px solid #D5D8DE;border-radius:10px;overflow:hidden;background:#fff}
 .stepper span{width:34px;height:34px;display:flex;align-items:center;justify-content:center;font:600 15px Brand,sans-serif;color:#3F4450}
+.nav div.lk{opacity:.5;border-style:dashed}
+.ops{--hdr:#16181D}
 .stepper b{width:44px;text-align:center;font:600 14px Brand,sans-serif;border-left:1px solid #E5E7EB;border-right:1px solid #E5E7EB;line-height:34px}
 </style></head>
 <body>
 <div class="page-head">
   <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/112-Change-plan-and-users.html">Open in clickable prototype &rarr;</a>
   <div class="eyebrow">112 &middot; Hub</div>
-  <div class="title">Change plan / add users</div>
-  <div class="sub">Where Upgrade buttons land. Dana clicked DRM in the Fund II portal (308), so the banner says why she's here and Enterprise is preselected. Same screen handles extra 250-user packs. Proration is shown up front.</div><div class="pn"><a href="111-Portal-detail.html">&larr; 111 Portal detail</a> &nbsp;&middot;&nbsp; <a href="113-Billing.html">113 Billing &rarr;</a></div>
+  <div class="title">Billing options (monthly or annual)</div>
+  <div class="sub">Changed 12/8. With one plan, "change plan" becomes monthly versus annual billing (20% off for an annual commitment) and the card on file. Stripe handles the switch and proration.</div><div class="pn"><a href="111-Portal-detail.html">&larr; 111 Portal detail (trial)</a> &nbsp;&middot;&nbsp; <a href="113-Billing.html">113 Billing (trial) &rarr;</a></div>
 </div>
-<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="112 Change plan / add users">
-<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="on">My portals</div><div class="">Billing</div><div class="">Team</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; Fund II Investor Portal &middot; Change plan</div>
+<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="112 Billing options (monthly or annual)">
+<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="">My portals</div><div class="">Usage</div><div class="on">Billing</div><div class="">Team</div><div class="">What&#39;s new</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; hub.mstrategygroup.com &middot; Billing options</div>
 <div style="padding:28px 40px 40px;min-height:740px">
-  <div class="banner info"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1F3864" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg> You came here from <b>&nbsp;DRM&nbsp;</b> in Fund II Investor Portal. DRM is included in Enterprise.</div>
-  <div class="h1 mt24">Change plan for Fund II Investor Portal</div>
-  <div class="t12 muted mt8">Changes apply right away. You're charged the difference for the rest of this billing period.</div>
-  <div class="row mt24" style="gap:24px">
-    <div style="flex:1">
-      <div class="grid3" style="align-items:stretch"><div class="tier"><div class="tag">Current plan</div><div class="tn">Base</div><div class="tp">$X,XXX <small>/ month</small></div><div class="t12 muted">500 monthly active users included</div><ul><li><span class="tick">&#10003;</span>Branded portal</li><li><span class="tick">&#10003;</span>File share and bulk upload</li><li><span class="tick">&#10003;</span>Forms builder</li><li><span class="tick">&#10003;</span>Notifications</li><li><span class="tick">&#10003;</span>In-app messaging</li><li><span class="tick">&#10003;</span>Standard integrations</li></ul><div class="btn s lg" style="margin-top:auto">Current plan</div></div><div class="tier"><div class="tn">Premium</div><div class="tp">$X,XXX <small>/ month</small></div><div class="t12 muted">500 monthly active users included</div><ul><li><span class="tick">&#10003;</span>Everything in Base</li><li><span class="tick">&#10003;</span>Pages</li><li><span class="tick">&#10003;</span>Workflow builder</li><li><span class="tick">&#10003;</span>Project management</li><li><span class="tick">&#10003;</span>Sign app</li></ul><div class="btn s lg" style="margin-top:auto">Choose</div></div><div class="tier sel"><div class="tn">Enterprise</div><div class="tp">$X,XXX <small>/ month</small></div><div class="t12 muted">1,000 monthly active users included</div><ul><li><span class="tick">&#10003;</span>Everything in Premium</li><li><span class="tick">&#10003;</span>RBAC / ABAC</li><li><span class="tick">&#10003;</span>DRM</li><li><span class="tick">&#10003;</span>Forensic watermarking</li><li><span class="tick">&#10003;</span>Single tenant option (contact us)</li></ul><div class="btn o lg" style="margin-top:auto">&#10003; Selected</div></div></div>
-      <div class="card mt16" style="padding:18px 20px"><div class="row" style="align-items:center;gap:20px">
-        <div style="flex:1"><div class="b14">Extra users</div><div class="t12 muted" style="margin-top:4px">Enterprise includes 1,000 monthly active users. This portal used 38 this month.</div></div>
-        <div class="stepper"><span>&minus;</span><b>0</b><span>+</span></div><span class="t12 muted">$XXX / mo per 250</span></div></div>
+  <div class="h1">Billing options for Cedar Ridge Portal</div>
+  <div class="t12 muted mt8">Switch between monthly and annual billing, or change the card on file.</div>
+  <div class="row mt24" style="gap:24px;align-items:flex-start">
+    <div style="flex:1" class="col">
+      <div class="grid2">
+        <div class="tier"><div class="tag">Current</div><div class="tn">Monthly</div><div class="tp">$1,445 <small>/ month</small></div><div class="t12 muted">Billed on the 1st. Cancel any time.</div><div class="btn s lg" style="margin-top:16px">Current</div></div>
+        <div class="tier sel"><div class="tag">Save 20%</div><div class="tn">Annual</div><div class="tp">$1,156 <small>/ month</small></div><div class="t12 muted">Prepaid $13,872 once a year. Saves $3,468.</div><div class="btn o lg" style="margin-top:16px">&#10003; Selected</div></div>
+      </div>
+      <div class="banner info"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1F3864" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 015.8 1c0 2-3 3-3 3M12 17h.01"/></svg> <span class="t12">Switching during your trial changes what you're charged on Mar 11: the annual prepayment instead of the prorated month.</span></div>
     </div>
-    <div class="card" style="width:340px;flex:none"><div class="ch">Summary</div><div class="cb col" style="gap:12px">
-      <div class="row"><span class="t12 sp">Current plan</span><span class="t12">Base &middot; $X,XXX / mo</span></div>
-      <div class="row"><span class="t12 sp">New plan</span><span class="b13">Enterprise &middot; $X,XXX / mo</span></div>
-      <div class="row"><span class="t12 sp">Due today (prorated)</span><span class="b13">$XXX</span></div>
-      <div class="row"><span class="t12 sp">Charged to</span><span class="t12">Visa 4242</span></div>
-      <div style="border-top:1px solid #EFF0F2;padding-top:12px" class="t12">Unlocks: <b>RBAC / ABAC, DRM, Forensic watermarking</b>, plus everything in Premium.</div>
-      <div class="btn o lg" style="width:100%">Upgrade to Enterprise</div>
-      <div class="t11 muted" style="text-align:center">Need single tenant hosting? <span style="color:var(--deep);font-weight:600">Contact us</span></div></div></div>
+    <div class="col" style="width:340px;flex:none">
+    <div class="card"><div class="ch">Summary</div><div class="cb col" style="gap:12px">
+      <div class="row"><span class="t12 sp">Now</span><span class="t12">Monthly &middot; $1,445 / mo</span></div>
+      <div class="row"><span class="t12 sp">New</span><span class="b13">Annual &middot; $13,872 / yr</span></div>
+      <div class="row"><span class="t12 sp">Charged on Mar 11</span><span class="b13">$13,872</span></div>
+      <div class="row"><span class="t12 sp">Card</span><span class="t12">Visa 4242 &middot; <span style="color:var(--deep);font-weight:600">Change</span></span></div>
+      <div class="btn o lg" style="width:100%">Switch to annual billing</div></div></div>
+    </div>
   </div>
 </div><div class="foot"><span class="c">&copy; 2026 M Strategy Group &middot; Portal Hub</span><div class="l"><span>Privacy</span><span>Terms</span><span>Security</span><span>Support</span></div><span class="c">Payments processed by Stripe</span></div>
 </div></div>
