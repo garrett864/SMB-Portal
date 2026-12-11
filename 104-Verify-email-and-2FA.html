@@ -1,5 +1,5 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>104 &middot; Verify email and set up two-factor sign-in &middot; SMB Portal</title>
+<html><head><meta charset="utf-8"><title>104 &middot; Confirm your email (first sign-in) &middot; SMB Portal</title>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -190,30 +190,20 @@ body{display:flex;flex-direction:column;align-items:center}
 <div class="page-head">
   <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/104-Verify-email-and-2FA.html">Open in clickable prototype &rarr;</a>
   <div class="eyebrow">104 &middot; Hub · Sign up</div>
-  <div class="title">Verify email and set up two-factor sign-in</div>
-  <div class="sub">Email verified with a 6-digit code, then mandatory two-factor setup (authenticator app or text message). After this Dana lands in the hub.</div><div class="pn"><a href="103-Create-account.html">&larr; 103 Create account (buy form)</a> &nbsp;&middot;&nbsp; <a href="105-Hub-empty-state.html">105 Hub dashboard: first visit &rarr;</a></div>
+  <div class="title">Confirm your email (first sign-in)</div>
+  <div class="sub">After Create account the user goes straight to sign-in, and this screen shows only if their email isn't verified yet: a 6-digit code (201), once. After that it's plain email and password. The required authenticator or text-message setup is gone from the hub sign-up. Two-factor sign-in stays a feature of the launched portal.</div><div class="pn"><a href="103-Create-account.html">&larr; 103 Create account</a> &nbsp;&middot;&nbsp; <a href="105-Hub-empty-state.html">105 Hub dashboard: first visit &rarr;</a></div>
 </div>
-<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="104 Verify email and set up two-factor sign-in">
+<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="104 Confirm your email (first sign-in)">
 <div class="hdr light" style="height:72px;padding:0 40px"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"></div><div style="display:flex;gap:30px"><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Platform</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Features</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Pricing</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Why MStrategy</span><span style="font:500 14px Brand,sans-serif;color:#2A2E37">Contact</span></div><div class="hr"><span style="font:600 14px Brand,sans-serif;color:#2A2E37">Sign in</span><div class="btn o">Get started</div></div></div>
-<div style="padding:40px 0 60px;display:flex;flex-direction:column;align-items:center;background:linear-gradient(180deg,#FFF7F1,#F3F3F3)">
-  <div class="steps"><div class="stp done"><i>&#10003;</i>Create account</div><div class="stl"></div><div class="stp on"><i>2</i>Verify</div><div class="stl"></div><div class="stp "><i>3</i>Choose a plan and pay</div></div>
-  <div class="grid2 mt24" style="width:1040px;align-items:start">
-    <div class="card" style="padding:28px">
-      <div class="row" style="align-items:center"><div class="dot ok">&#10003;</div><div class="h3">Verify your email</div><div class="sp"></div><span class="pill ok">Verified</span></div>
-      <div class="t12 muted mt12">We sent a 6-digit code to <b style="color:#16181D">dana@cedarridgeadvisory.com</b>.</div>
-      <div class="otp mt16"><div>4</div><div>8</div><div>1</div><div>2</div><div>9</div><div>0</div></div>
-      <div class="t12 muted mt16">Didn't get it? <span style="color:var(--deep);font-weight:600">Resend code</span></div>
-    </div>
-    <div class="card" style="padding:28px">
-      <div class="row" style="align-items:center"><div class="dot run">2</div><div class="h3">Set up two-factor sign-in</div></div>
-      <div class="t12 muted mt12">Required for every account. Choose how you'd like to get your codes.</div>
-      <div class="col mt16" style="gap:10px">
-        <div class="row" style="border:2px solid var(--acc);border-radius:12px;padding:12px 14px;gap:10px;align-items:center;background:var(--soft)"><div class="radio on" style="border-color:var(--acc)"></div><div><div class="b13">Authenticator app</div><div class="t11 muted">Recommended. Microsoft Authenticator, Google Authenticator, 1Password</div></div></div>
-        <div class="row" style="border:1px solid #E2E4E8;border-radius:12px;padding:12px 14px;gap:10px;align-items:center"><div class="radio"></div><div><div class="b13">Text message</div><div class="t11 muted">A code sent to (303) 555-0148</div></div></div>
-      </div>
-      <div class="row mt16" style="gap:18px;align-items:center"><div class="qr"></div><div class="col" style="gap:8px;flex:1"><div class="t12">Scan this code with your app, then enter the 6-digit code it shows.</div><div class="otp" style="gap:6px"><div class="f" style="width:40px;height:48px;font-size:20px">7</div><div style="width:40px;height:48px;font-size:20px">3</div><div style="width:40px;height:48px;font-size:20px"></div><div style="width:40px;height:48px"></div><div style="width:40px;height:48px"></div><div style="width:40px;height:48px"></div></div></div></div>
-      <div class="btn o lg mt24" style="width:100%">Verify and continue</div>
-    </div>
+<div style="padding:72px 0 80px;display:flex;flex-direction:column;align-items:center;background:linear-gradient(180deg,#FFF7F1,#F3F3F3);min-height:760px">
+  <div class="card" style="padding:36px 40px;width:520px;text-align:center">
+    <div style="width:56px;height:56px;border-radius:16px;background:var(--soft);display:flex;align-items:center;justify-content:center;margin:0 auto"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EC6412" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div>
+    <div class="h2 mt16">Check your email</div>
+    <div class="t12 muted mt8" style="font-size:14px;line-height:1.6">We sent a 6-digit code to <b style="color:#16181D">dana@cedarridgeadvisory.com</b>.</div>
+    <div class="otp mt24" style="justify-content:center"><div>4</div><div>8</div><div>1</div><div>2</div><div>9</div><div class="f">0</div></div>
+    <div class="btn o lg mt24" style="width:100%">Verify and continue</div>
+    <div class="t12 muted mt16">Didn't get it? <span style="color:var(--deep);font-weight:600">Resend code</span> &middot; <span style="color:var(--deep);font-weight:600">Use a different email</span></div>
+    <div class="t11 muted mt16" style="border-top:1px solid #EFF0F2;padding-top:14px">You only need a code this first time. After that, sign in with your email and password.</div>
   </div>
 </div>
 <div style="background:#1E1F22;color:#C9CDD5;padding:28px 64px;display:flex;justify-content:space-between;align-items:center;font:400 12px Brand,sans-serif"><span>&copy; 2026 M Strategy Group &middot; info@mstrategygroup.com</span><span style="display:flex;gap:20px"><span>Privacy Policy</span><span>Terms and Conditions</span><span>Security</span><span>Contact Us</span></span><span>Microsoft Azure Cloud &middot; Native Box ICM &amp; AI &middot; SOC2 Type II</span></div>

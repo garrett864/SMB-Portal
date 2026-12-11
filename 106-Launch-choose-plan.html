@@ -1,5 +1,5 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>106 &middot; Start trial: use case and billing &middot; SMB Portal</title>
+<html><head><meta charset="utf-8"><title>106 &middot; Launch step 1: name your portal &middot; SMB Portal</title>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -190,28 +190,29 @@ body{display:flex;flex-direction:column;align-items:center}
 <div class="page-head">
   <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/106-Launch-choose-plan.html">Open in clickable prototype &rarr;</a>
   <div class="eyebrow">106 &middot; Hub · Launch</div>
-  <div class="title">Start trial: use case and billing</div>
-  <div class="sub">With one plan there is nothing to choose, so this step now asks what the portal is for (dropdown of use cases) and whether to bill monthly or prepay annually (20% off) after the trial. The use case helps setup, messaging and market segmentation, and it is how we tell two portals on the same Box apart. The hub runs on its own subdomain (hub.mstrategygroup.com) so the main website stays as it is.</div><div class="pn"><a href="105-Hub-empty-state.html">&larr; 105 Hub dashboard: first visit</a> &nbsp;&middot;&nbsp; <a href="107-Launch-configure.html">107 Start trial: name your portal &rarr;</a></div>
+  <div class="title">Launch step 1: name your portal</div>
+  <div class="sub">The first launch screen asks only for what's needed to set up a portal: name, address and use case. Breadcrumbs at the top show the three steps, and the third is marked optional. Branding is optional: we read logo and colors from the company website (testing an automatic scraper; manual upload if it doesn't pan out). The address label is still being decided. All portals run as subdomains off one multi-tenant service.</div><div class="pn"><a href="105-Hub-empty-state.html">&larr; 105 Hub dashboard: first visit</a> &nbsp;&middot;&nbsp; <a href="107-Launch-configure.html">107 Launch step 2: card and start trial &rarr;</a></div>
 </div>
-<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="106 Start trial: use case and billing">
-<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="on">My portals</div><div class="">Usage</div><div class="">Billing</div><div class="">Team</div><div class="">What&#39;s new</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; hub.mstrategygroup.com &middot; Start your trial</div>
+<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="106 Launch step 1: name your portal">
+<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="on">My portals</div><div class="">Usage</div><div class="">Billing</div><div class="">Team</div><div class="">What&#39;s new</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; hub.mstrategygroup.com &middot; Launch a portal</div>
 <div style="padding:28px 40px 40px;min-height:740px">
-  <div class="steps"><div class="stp on"><i>1</i>Your portal</div><div class="stl"></div><div class="stp "><i>2</i>Name and Box</div><div class="stl"></div><div class="stp "><i>3</i>Card and start</div></div>
-  <div class="h1 mt24">What's this portal for?</div>
-  <div class="t12 muted mt8">It helps us set up your demo the right way. Each portal is for one use case.</div>
+  <div class="steps"><div class="stp on"><i>1</i>Name your portal</div><div class="stl"></div><div class="stp "><i>2</i>Card and start</div><div class="stl"></div><div class="stp "><i>3</i>Box details (optional)</div></div>
+  <div class="h1 mt24">Name your portal</div>
+  <div class="t12 muted mt8">You can change any of this later.</div>
   <div class="row mt24" style="gap:24px;align-items:flex-start">
     <div style="flex:1" class="col">
-      <div class="card"><div class="ch">Use case</div><div class="cb">
-        <label class="lbl">What will you use this portal for?</label>
-        <div class="field" style="justify-content:space-between">Client onboarding <span>&#9662;</span></div>
-        <div class="card mt8" style="padding:6px;box-shadow:0 10px 24px rgba(0,0,0,.08);width:340px"><div class="t12" style="padding:7px 12px;background:var(--soft);font-weight:600;border-radius:6px">Client onboarding</div><div class="t12" style="padding:7px 12px;">Accounting and tax</div><div class="t12" style="padding:7px 12px;">Investor relations</div><div class="t12" style="padding:7px 12px;">Legal and contracts</div><div class="t12" style="padding:7px 12px;">HR and employee files</div><div class="t12" style="padding:7px 12px;">Vendor and partner exchange</div><div class="t12" style="padding:7px 12px;">Other</div></div>
-        <div class="mt16"><div style=""><label class="lbl">Who will use it? (optional)</label><div class="field ph">Our advisors and about 40 clients</div></div></div>
+      <div class="card"><div class="cb col">
+        <div style=""><label class="lbl">Portal name</label><div class="field">Cedar Ridge Portal</div><div class="hint">Your users see this on the login page and in emails.</div></div>
+        <div><label class="lbl">Portal address</label><div class="row" style="gap:0;align-items:stretch"><div class="field" style="border-radius:8px 0 0 8px;background:#F6F7F9;color:#6B7280">https://inportal.com/</div><div class="field" style="border-radius:0 8px 8px 0;border-left:0;flex:1"><b>cedarridge</b></div></div>
+        <div class="row mt8" style="gap:6px;align-items:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#166534" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M20 6L9 17l-5-5"/></svg><span class="t12" style="color:#166534">Available</span></div></div>
+        <div><label class="lbl">What will you use it for?</label><div class="field" style="justify-content:space-between">Client onboarding <span>&#9662;</span></div><div class="hint">Helps us set up your demo the right way. One use case per portal.</div></div>
       </div></div>
-      <div class="card"><div class="ch">Billing after your trial</div><div class="cb">
-        <div class="grid2">
-          <div class="row" style="border:2px solid var(--acc);background:var(--soft);border-radius:12px;padding:14px;gap:10px;align-items:flex-start"><div class="radio on" style="border-color:var(--acc);margin-top:2px"></div><div><div class="b13">Monthly &middot; $1,445 / mo</div><div class="t12 muted" style="margin-top:3px">No commitment. Cancel any time.</div></div></div>
-          <div class="row" style="border:1px solid #E2E4E8;border-radius:12px;padding:14px;gap:10px;align-items:flex-start"><div class="radio" style="margin-top:2px"></div><div><div class="b13">Annual &middot; $1,156 / mo</div><div class="t12 muted" style="margin-top:3px">Save 20%, prepaid $13,872 once a year.</div></div></div>
-        </div></div></div>
+      <div class="card"><div class="ch">Branding<span class="pill neu">Optional</span></div><div class="cb">
+        <div class="row" style="gap:16px;align-items:center;border:1px solid #EFF0F2;border-radius:12px;padding:14px">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B44A0B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 2a10 10 0 000 20c1 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.7 1.7-1.7h2a5.6 5.6 0 005.6-5.5C22 6 17.5 2 12 2z"/></svg>
+          <div style="flex:1"><div class="b13">We'll brand it for you</div><div class="t12 muted" style="margin-top:3px">We pull your logo and colors from <b style="color:#16181D">cedarridgeadvisory.com</b>. Want to use something else? Upload a logo any time after launch.</div></div>
+          <div class="btn s sm">Upload logo</div></div>
+      </div></div>
     </div>
     
 <div class="card" style="width:340px;flex:none"><div class="ch">Summary</div><div class="cb col" style="gap:12px">
@@ -222,7 +223,7 @@ body{display:flex;flex-direction:column;align-items:center}
   
   <div class="t11 muted" style="border-top:1px solid #EFF0F2;padding-top:12px">Cancel before your trial ends and you won't be charged again.</div></div></div>
   </div>
-  <div class="row mt24"><div class="btn g">&larr; Cancel</div><div class="sp"></div><div class="btn o lg">Continue to configure</div></div>
+  <div class="row mt24"><div class="btn g">&larr; Cancel</div><div class="sp"></div><div class="btn o lg">Continue</div></div>
 </div><div class="foot"><span class="c">&copy; 2026 M Strategy Group &middot; Portal Hub</span><div class="l"><span>Privacy</span><span>Terms</span><span>Security</span><span>Support</span></div><span class="c">Payments processed by Stripe</span></div>
 </div></div>
 </body></html>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>112 &middot; Billing options (monthly or annual) &middot; SMB Portal</title>
+<html><head><meta charset="utf-8"><title>112 &middot; Payment details &middot; SMB Portal</title>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -190,29 +190,29 @@ body{display:flex;flex-direction:column;align-items:center}
 <div class="page-head">
   <a class="back" href="index.html">&larr; All screens</a> &nbsp;&middot;&nbsp; <a class="back" href="app/112-Change-plan-and-users.html">Open in clickable prototype &rarr;</a>
   <div class="eyebrow">112 &middot; Hub</div>
-  <div class="title">Billing options (monthly or annual)</div>
-  <div class="sub">With one plan, "change plan" becomes monthly versus annual billing (20% off for an annual commitment) and the card on file. Stripe handles the switch and proration.</div><div class="pn"><a href="111-Portal-detail.html">&larr; 111 Portal detail (trial)</a> &nbsp;&middot;&nbsp; <a href="113-Billing.html">113 Billing (trial) &rarr;</a></div>
+  <div class="title">Payment details</div>
+  <div class="sub">Billing is monthly only for now, so the monthly-versus-annual switch is gone. This screen now just updates the card on file and the billing contact. Stripe stores the card.</div><div class="pn"><a href="111-Portal-detail.html">&larr; 111 Portal detail (trial)</a> &nbsp;&middot;&nbsp; <a href="113-Billing.html">113 Billing (trial) &rarr;</a></div>
 </div>
-<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="112 Billing options (monthly or annual)">
-<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="">My portals</div><div class="">Usage</div><div class="on">Billing</div><div class="">Team</div><div class="">What&#39;s new</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; hub.mstrategygroup.com &middot; Billing options</div>
+<div class="stage"><div class="frame" style="--hdr:#2B2B2E;--acc:#EC6412;--soft:#FDF0E7;--deep:#B44A0B;--grad:linear-gradient(90deg,#F7892F 0%,#EC6412 55%,#C9500C 100%);position:relative;" data-screen-label="112 Payment details">
+<div class="hdr light"><div class="brand"><img src="assets/mstrategy-logo.png" alt="MStrategy" style="height:40px;width:auto;display:block"><div class="dv" style="background:#E2E4E8"></div><div class="prod" style="color:#3F4450;font-weight:600">Portal Hub</div></div><div class="nav"><div class="">My portals</div><div class="">Usage</div><div class="on">Billing</div><div class="">Team</div><div class="">What&#39;s new</div><div class="">Help</div></div><div class="hr"><span class="acct">Cedar Ridge Advisory</span><div class="bell"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M18 8.5a6 6 0 10-12 0c0 4.2-1.4 5.6-2 6.3-.3.3-.1.9.4.9h15.2c.5 0 .7-.6.4-.9-.6-.7-2-2.1-2-6.3z"/><path d="M10.2 19.3a2.2 2.2 0 003.6 0"/></svg><b></b></div><div class="av">DM</div></div></div><div class="strip">Portal Hub &middot; hub.mstrategygroup.com &middot; Payment details</div>
 <div style="padding:28px 40px 40px;min-height:740px">
-  <div class="h1">Billing options for Cedar Ridge Portal</div>
-  <div class="t12 muted mt8">Switch between monthly and annual billing, or change the card on file.</div>
+  <div class="h1">Payment details for Cedar Ridge Portal</div>
+  <div class="t12 muted mt8">Change the card on file or who gets receipts.</div>
   <div class="row mt24" style="gap:24px;align-items:flex-start">
     <div style="flex:1" class="col">
-      <div class="grid2">
-        <div class="tier"><div class="tag">Current</div><div class="tn">Monthly</div><div class="tp">$1,445 <small>/ month</small></div><div class="t12 muted">Billed on the 1st. Cancel any time.</div><div class="btn s lg" style="margin-top:16px">Current</div></div>
-        <div class="tier sel"><div class="tag">Save 20%</div><div class="tn">Annual</div><div class="tp">$1,156 <small>/ month</small></div><div class="t12 muted">Prepaid $13,872 once a year. Saves $3,468.</div><div class="btn o lg" style="margin-top:16px">&#10003; Selected</div></div>
-      </div>
-      <div class="banner info"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1F3864" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 015.8 1c0 2-3 3-3 3M12 17h.01"/></svg> <span class="t12">Switching during your trial changes what you're charged on Mar 11: the annual prepayment instead of the prorated month.</span></div>
+      <div class="card"><div class="ch">Card<span class="t11 muted">Secured by Stripe</span></div><div class="cb col">
+        <div style=""><label class="lbl">Name on card</label><div class="field">Dana Mercer</div></div>
+        <div><label class="lbl">Card</label><div class="field"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>&nbsp; 5555 5555 5555 4444<span class="sp"></span><span class="muted">09 / 29 &nbsp;&nbsp; &bull;&bull;&bull;</span></div></div>
+        <div class="grid2"><div style=""><label class="lbl">Country</label><div class="field">United States</div></div><div style=""><label class="lbl">ZIP code</label><div class="field">80202</div></div></div></div></div>
+      <div class="card"><div class="ch">Billing contact</div><div class="cb"><div style=""><label class="lbl">Send receipts to</label><div class="field">billing@cedarridgeadvisory.com</div><div class="hint">Receipts also go to the Account Owner.</div></div></div></div>
     </div>
     <div class="col" style="width:340px;flex:none">
-    <div class="card"><div class="ch">Summary</div><div class="cb col" style="gap:12px">
-      <div class="row"><span class="t12 sp">Now</span><span class="t12">Monthly &middot; $1,445 / mo</span></div>
-      <div class="row"><span class="t12 sp">New</span><span class="b13">Annual &middot; $13,872 / yr</span></div>
-      <div class="row"><span class="t12 sp">Charged on Mar 11</span><span class="b13">$13,872</span></div>
-      <div class="row"><span class="t12 sp">Card</span><span class="t12">Visa 4242 &middot; <span style="color:var(--deep);font-weight:600">Change</span></span></div>
-      <div class="btn o lg" style="width:100%">Switch to annual billing</div></div></div>
+    <div class="card"><div class="ch">Your plan</div><div class="cb col" style="gap:12px">
+      <div class="row"><span class="t12 sp">Connect Base</span><span class="b13">$1,445 / mo</span></div>
+      <div class="row"><span class="t12 sp">Billed</span><span class="t12">Monthly, on the 1st</span></div>
+      <div class="row"><span class="t12 sp">Next charge</span><span class="t12">$978.87 on Mar 11</span></div>
+      <div class="row"><span class="t12 sp">Current card</span><span class="t12">Visa 4242</span></div>
+      <div class="btn o lg" style="width:100%">Save changes</div></div></div>
     </div>
   </div>
 </div><div class="foot"><span class="c">&copy; 2026 M Strategy Group &middot; Portal Hub</span><div class="l"><span>Privacy</span><span>Terms</span><span>Security</span><span>Support</span></div><span class="c">Payments processed by Stripe</span></div>
